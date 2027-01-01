@@ -1,0 +1,10 @@
+{
+  "appId": "vn.edu.uit.motdoisinhvien",
+  "appName": "UIT - Một đời sinh viên",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
